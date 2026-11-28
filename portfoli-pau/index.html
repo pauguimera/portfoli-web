@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfoli de Pau Guimerà Royo, estudiant de DAW">
+  <title>Pau Guimerà Royo · Portfoli</title>
+  <link rel="icon" type="image/x-icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- barra de progrés del scroll -->
+  <div class="progress" id="progress"></div>
+
+  <!-- menú de dalt, apareix quan baixes -->
+  <header class="nav" id="nav">
+    <a href="#inici" class="nav-logo">PGR<span>.</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mi</a></li>
+        <li><a href="#projectes">Projectes</a></li>
+        <li><a href="#habilitats">Habilitats</a></li>
+        <li><a href="#contacte">Contacte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PORTADA -->
+  <section class="hero" id="inici">
+    <div class="hero-bg">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-hello">Hola, sóc</p>
+        <h1 class="hero-name">Pau<br>Guimerà Royo</h1>
+        <p class="hero-role">Desenvolupador web</p>
+      </div>
+
+      <!-- foto sense fons damunt d'un cercle de llum -->
+      <div class="hero-visual">
+        <div class="hero-ring"></div>
+        <div class="hero-circle"></div>
+        <div class="hero-photo-wrap">
+          <img src="./foto-pau.webp" alt="Foto de Pau Guimerà Royo" class="hero-photo">
+        </div>
+      </div>
+    </div>
+
+    <a href="#sobre-mi" class="scroll-down" aria-label="Baixar">
+      <span class="mouse"><span class="wheel"></span></span>
+    </a>
+  </section>
+
+  <main>
+
+    <!-- SOBRE MI -->
+    <section class="section" id="sobre-mi">
+      <h2 class="section-title reveal">Sobre mi</h2>
+
+      <div class="about">
+        <div class="about-text reveal">
+          <p>Estic fent segon del CFGS de <strong>Desenvolupament d'Aplicacions Web (DAW)</strong> a La Salle de Gràcia i cada cop m'agrada més programar.</p>
+          <p>Sóc curiós, constant i m'agrada entendre com funcionen les coses fins al final. Busco una empresa on pugui créixer com a programador i aprendre de gent amb més experiència.</p>
+
+          <ul class="soft-skills">
+            <li class="reveal">Autoaprenentatge</li>
+            <li class="reveal">Organització</li>
+            <li class="reveal">Responsabilitat</li>
+            <li class="reveal">Adaptació</li>
+            <li class="reveal">Treball en equip</li>
+          </ul>
+        </div>
+
+        <div class="about-facts">
+          <div class="fact reveal">
+            <span class="fact-number" data-count="3">0</span>
+            <span class="fact-label">projectes destacats</span>
+          </div>
+          <div class="fact reveal">
+            <span class="fact-number" data-count="2" data-suffix="n">0</span>
+            <span class="fact-label">curs de DAW</span>
+          </div>
+          <div class="fact reveal">
+            <span class="fact-number" data-count="3">0</span>
+            <span class="fact-label">idiomes</span>
+          </div>
+          <div class="fact reveal">
+            <span class="fact-text">Barcelona</span>
+            <span class="fact-label">Permís de conduir B</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTES -->
+    <section class="section section-dark" id="projectes">
+      <h2 class="section-title reveal">Projectes</h2>
+
+      <div class="projects">
+        <article class="project reveal">
+          <span class="project-number">01</span>
+          <h3>PokeMemory</h3>
+          <img src="./pokememory.png" alt="Captura de PokeMemory" class="project-img">
+          <ul class="tags">
+            <li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vite</li><li>PokéAPI</li><li>Firebase</li>
+          </ul>
+          <a href="https://github.com/pauguimera/JS-Practise" target="_blank" rel="noopener" class="project-link">Veure el codi →</a>
+        </article>
+
+        <article class="project reveal">
+          <span class="project-number">02</span>
+          <h3>Travel Dashboard</h3>
+          <img src="./traveldashboard.png" alt="Captura de Travel Dashboard" class="project-img">
+          <ul class="tags">
+            <li>JavaScript</li><li>HTML</li><li>CSS</li><li>APIs REST</li><li>Vercel</li>
+          </ul>
+          <a href="https://github.com/pauguimera/practica2vercel" target="_blank" rel="noopener" class="project-link">Veure el codi →</a>
+        </article>
+
+        <article class="project reveal">
+          <span class="project-number">03</span>
+          <h3>Hearthstone</h3>
+          <img src="./Batalla de cartas en el calabozo medieval.webp" alt="Batalla de cartes de Hearthstone" class="project-img">
+          <ul class="tags">
+            <li>Java</li><li>POO</li>
+          </ul>
+          <a href="https://github.com/pauguimera/hearthstone" target="_blank" rel="noopener" class="project-link">Veure el codi →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- HABILITATS -->
+    <section class="section" id="habilitats">
+      <h2 class="section-title reveal">Habilitats tècniques</h2>
+
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Llenguatges</h3>
+          <ul class="chips"><li>Java</li><li>JavaScript</li><li>Python</li><li>PHP</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Web</h3>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>Vite</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Bases de dades</h3>
+          <ul class="chips"><li>SQL</li><li>MySQL</li><li>MySQLi (PHP)</li><li>Firebase</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Control de versions</h3>
+          <ul class="chips"><li>Git</li><li>GitHub</li></ul>
+        </div>
+        <div class="skill-group skill-wide reveal">
+          <h3>Desplegament web</h3>
+          <ul class="chips"><li>CGI-BIN</li><li>SSH</li><li>Wireshark</li><li>SCP</li><li>FTP</li><li>TFTP</li></ul>
+        </div>
+      </div>
+
+      <div class="languages reveal">
+        <h3>Idiomes</h3>
+        <div class="lang">
+          <span>Català</span><span class="lang-level">C1</span>
+          <div class="bar"><div class="bar-fill" style="--level: 95%"></div></div>
+        </div>
+        <div class="lang">
+          <span>Castellà</span><span class="lang-level">C1</span>
+          <div class="bar"><div class="bar-fill" style="--level: 95%"></div></div>
+        </div>
+        <div class="lang">
+          <span>Anglès</span><span class="lang-level">B2</span>
+          <div class="bar"><div class="bar-fill" style="--level: 70%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTE -->
+    <section class="section section-dark" id="contacte">
+      <h2 class="section-title reveal">Contacte</h2>
+
+      <div class="contact">
+        <div class="contact-info reveal">
+          <p>Si t'interessa el meu perfil o vols comentar qualsevol cosa, escriu-me.</p>
+          <ul>
+            <li><span>Correu</span><a href="mailto:pauguimera00@gmail.com">pauguimera00@gmail.com</a></li>
+            <li><span>Telèfon</span>+34 699 80 65 96</li>
+            <li><span>GitHub</span><a href="https://github.com/pauguimera" target="_blank" rel="noopener">github.com/pauguimera</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" action="https://formspree.io/f/xbgoejjn" method="POST">
+          <label for="email">Correu electrònic</label>
+          <input type="email" id="email" name="email" placeholder="exemple@gmail.com" required>
+
+          <label for="missatge">Missatge</label>
+          <textarea id="missatge" name="missatge" rows="4" placeholder="Hola Pau, ..."></textarea>
+
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Pau Guimerà Royo</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
